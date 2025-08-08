@@ -1,0 +1,21 @@
+# Core MCP and server dependencies
+langgraph>=0.3.27
+mcp[cli]>=1.6.0
+fastmcp>=0.1.0
+
+# Scientific computing and utilities
+numpy>=2.2.4
+
+# API clients
+openai>=1.72.0
+tavily-python>=0.5.4
+
+# Environment and configuration
+python-dotenv>=1.1.0
+
+# Development dependencies (optional)
+# pytest>=7.0.0
+# pytest-asyncio>=0.21.0
+# black>=23.0.0
+# flake8>=6.0.0
+# mypy>=1.0.0 
